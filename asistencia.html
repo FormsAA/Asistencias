@@ -1,32 +1,147 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lista de Asistencia</title>
-  <link rel="stylesheet" href="./styles.css">
-  </head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Asistencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
 <body>
-  <main>
-    <h1>Registro de Asistencia</h1>
-    <form id="asistenciaForm">
-      <input type="hidden" id="id">
-      
-      <label>Nombre Completo:
-        <input type="text" id="nombre" required>
-      </label>
+    <main class="app-card app-card--compact">
+        <header class="card-header">
+            <div class="header-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4"></path>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                <span>Control de Asistencia</span>
+            </div>
+            <h1>Registro de Asistencia</h1>
+            <p class="header-subtitle">Ingrese sus datos para confirmar su participación en la sesión.</p>
+        </header>
 
-      <label>Área / Departamento:
-        <input type="text" id="area" required>
-      </label>
+        <div class="card-body">
+            <form id="asistenciaForm">
+                <input type="hidden" id="id">
 
-      <label>Firma:
-        <input type="text" id="firma" required placeholder="Escribe tu nombre como firma">
-      </label>
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        Nombre Completo
+                    </span>
+                    <input type="text" id="nombre" required placeholder="Ingrese su nombre y apellidos">
+                </label>
 
-      <button type="submit" id="registrarBtn">Registrar Asistencia</button>
-    </form>
-  </main>
-  <script src="./registro.js"></script>
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                        Área / Departamento
+                    </span>
+                    <input type="text" id="area" required placeholder="Indique su área o departamento">
+                </label>
+
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                        Firma
+                    </span>
+                    <input type="text" id="firma" required placeholder="Escribe tu nombre como firma">
+                </label>
+
+                <button type="submit" id="registrarBtn">Registrar Asistencia</button>
+            </form>
+        </div>
+    </main>
+    <script src="./registro.js"></script>
 </body>
+
+</html><!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Asistencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <main class="app-card app-card--compact">
+        <header class="card-header">
+            <div class="header-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4"></path>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+                <span>Control de Asistencia</span>
+            </div>
+            <h1>Registro de Asistencia</h1>
+            <p class="header-subtitle">Ingrese sus datos para confirmar su participación en la sesión.</p>
+        </header>
+
+        <div class="card-body">
+            <form id="asistenciaForm">
+                <input type="hidden" id="id">
+
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        Nombre Completo
+                    </span>
+                    <input type="text" id="nombre" required placeholder="Ingrese su nombre y apellidos">
+                </label>
+
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                        Área / Departamento
+                    </span>
+                    <input type="text" id="area" required placeholder="Indique su área o departamento">
+                </label>
+
+                <label>
+                    <span class="label-text">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                        Firma
+                    </span>
+                    <input type="text" id="firma" required placeholder="Escribe tu nombre como firma">
+                </label>
+
+                <button type="submit" id="registrarBtn">Registrar Asistencia</button>
+            </form>
+        </div>
+    </main>
+    <script src="./registro.js"></script>
+</body>
+
 </html>
